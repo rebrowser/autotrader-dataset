@@ -157,7 +157,7 @@
     "name": "exteriorColor",
     "type": "string",
     "description": "Exterior color name (e.g., Alpine White, Capri Blue)",
-    "fillRate": 99,
+    "fillRate": 98,
     "premium": false
   },
   {
@@ -402,21 +402,21 @@
     "name": "kbbConsumerRatings",
     "type": "float",
     "description": "KBB consumer rating (1-5 scale)",
-    "fillRate": 65,
+    "fillRate": 64,
     "premium": false
   },
   {
     "name": "kbbConsumerReviewCount",
     "type": "float",
     "description": "Number of KBB consumer reviews",
-    "fillRate": 65,
+    "fillRate": 64,
     "premium": false
   },
   {
     "name": "safetyRecallCount",
     "type": "float",
     "description": "Number of open safety recalls",
-    "fillRate": 60,
+    "fillRate": 59,
     "premium": false
   },
   {
@@ -430,21 +430,21 @@
     "name": "options",
     "type": "string",
     "description": "Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other",
-    "fillRate": 66,
+    "fillRate": 65,
     "premium": false
   },
   {
     "name": "optionsCount",
     "type": "float",
     "description": "Total number of options across all categories",
-    "fillRate": 66,
+    "fillRate": 65,
     "premium": false
   },
   {
     "name": "description",
     "type": "string",
     "description": "Full marketing description text (HTML tags stripped except br)",
-    "fillRate": 67,
+    "fillRate": 66,
     "premium": false
   },
   {
