@@ -402,14 +402,14 @@
     "name": "kbbConsumerRatings",
     "type": "float",
     "description": "KBB consumer rating (1-5 scale)",
-    "fillRate": 62,
+    "fillRate": 61,
     "premium": false
   },
   {
     "name": "kbbConsumerReviewCount",
     "type": "float",
     "description": "Number of KBB consumer reviews",
-    "fillRate": 62,
+    "fillRate": 61,
     "premium": false
   },
   {
@@ -444,7 +444,7 @@
     "name": "description",
     "type": "string",
     "description": "Full marketing description text (HTML tags stripped except br)",
-    "fillRate": 64,
+    "fillRate": 63,
     "premium": false
   },
   {
