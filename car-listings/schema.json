@@ -115,7 +115,7 @@
     "name": "salePrice",
     "type": "float",
     "description": "Listed sale price in USD",
-    "fillRate": 95,
+    "fillRate": 94,
     "premium": true
   },
   {
@@ -129,7 +129,7 @@
     "name": "dealIndicator",
     "type": "string",
     "description": "KBB deal rating (Great, Good, Fair, High, Overpriced)",
-    "fillRate": 46,
+    "fillRate": 45,
     "premium": false
   },
   {
@@ -178,7 +178,7 @@
     "name": "interiorColorSimple",
     "type": "string",
     "description": "Simplified interior color (e.g., BROWN, BLUE, BLACK)",
-    "fillRate": 95,
+    "fillRate": 94,
     "premium": false
   },
   {
@@ -416,28 +416,28 @@
     "name": "safetyRecallCount",
     "type": "float",
     "description": "Number of open safety recalls",
-    "fillRate": 57,
+    "fillRate": 56,
     "premium": false
   },
   {
     "name": "vhrPreview",
     "type": "string",
     "description": "Vehicle history report preview flags (JSON array: NO_SALVAGE_TITLE, NO_ACCIDENTS_REPORTED, ONE_OWNER, etc.)",
-    "fillRate": 94,
+    "fillRate": 93,
     "premium": false
   },
   {
     "name": "options",
     "type": "string",
     "description": "Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other",
-    "fillRate": 63,
+    "fillRate": 62,
     "premium": false
   },
   {
     "name": "optionsCount",
     "type": "float",
     "description": "Total number of options across all categories",
-    "fillRate": 63,
+    "fillRate": 62,
     "premium": false
   },
   {
