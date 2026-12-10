@@ -62,14 +62,14 @@
           rx="1" fill="#22c55eb3" />
   <rect x="779" y="187" width="28" height="53"
           rx="1" fill="#22c55eb3" />
-  <rect x="809" y="229" width="28" height="11"
+  <rect x="809" y="207" width="28" height="33"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="73,240 103,235 133,230 163,228 193,222 223,218 253,217 283,217 313,217 343,207 373,200 403,197 433,192 463,189 493,183 523,178 553,174 583,174 613,174 643,154 673,114 703,103 733,81 763,65 793,53 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="73,240 103,235 133,230 163,228 193,222 223,218 253,218 283,218 313,218 343,208 373,201 403,198 433,194 463,191 493,184 523,180 553,176 583,176 613,176 643,157 673,117 703,107 733,85 763,70 793,58 823,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
-           >5M</text>
+           >6M</text>
   <text x="52" y="149" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
            >4M</text>
