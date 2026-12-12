@@ -80,7 +80,7 @@
     "name": "trim",
     "type": "string",
     "description": "Vehicle trim level (e.g., xDrive30i, 3.5T Prestige)",
-    "fillRate": 96,
+    "fillRate": 95,
     "premium": false
   },
   {
@@ -122,35 +122,35 @@
     "name": "msrp",
     "type": "float",
     "description": "Manufacturer Suggested Retail Price in USD (for New vehicles)",
-    "fillRate": 13,
+    "fillRate": 14,
     "premium": false
   },
   {
     "name": "dealIndicator",
     "type": "string",
     "description": "KBB deal rating (Great, Good, Fair, High, Overpriced)",
-    "fillRate": 45,
+    "fillRate": 44,
     "premium": false
   },
   {
     "name": "kbbFairPurchasePrice",
     "type": "float",
     "description": "KBB Fair Purchase Price estimate in USD",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": true
   },
   {
     "name": "kbbFairPriceLow",
     "type": "float",
     "description": "KBB Fair Purchase Price low range in USD",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
     "name": "kbbFairPriceHigh",
     "type": "float",
     "description": "KBB Fair Purchase Price high range in USD",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
@@ -304,7 +304,7 @@
     "name": "isNoHagglePrice",
     "type": "bool",
     "description": "No-haggle/fixed price flag",
-    "fillRate": 24,
+    "fillRate": 23,
     "premium": false
   },
   {
@@ -325,7 +325,7 @@
     "name": "mainImageIsStock",
     "type": "bool",
     "description": "Main image is stock photo (not actual vehicle)",
-    "fillRate": 24,
+    "fillRate": 23,
     "premium": false
   },
   {
@@ -395,70 +395,70 @@
     "name": "kbbVehicleId",
     "type": "float",
     "description": "KBB vehicle ID for price lookup",
-    "fillRate": 91,
+    "fillRate": 90,
     "premium": false
   },
   {
     "name": "kbbConsumerRatings",
     "type": "float",
     "description": "KBB consumer rating (1-5 scale)",
-    "fillRate": 60,
+    "fillRate": 57,
     "premium": false
   },
   {
     "name": "kbbConsumerReviewCount",
     "type": "float",
     "description": "Number of KBB consumer reviews",
-    "fillRate": 60,
+    "fillRate": 57,
     "premium": false
   },
   {
     "name": "safetyRecallCount",
     "type": "float",
     "description": "Number of open safety recalls",
-    "fillRate": 55,
+    "fillRate": 53,
     "premium": false
   },
   {
     "name": "vhrPreview",
     "type": "string",
     "description": "Vehicle history report preview flags (JSON array: NO_SALVAGE_TITLE, NO_ACCIDENTS_REPORTED, ONE_OWNER, etc.)",
-    "fillRate": 93,
+    "fillRate": 92,
     "premium": false
   },
   {
     "name": "options",
     "type": "string",
     "description": "Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other",
-    "fillRate": 61,
+    "fillRate": 59,
     "premium": false
   },
   {
     "name": "optionsCount",
     "type": "float",
     "description": "Total number of options across all categories",
-    "fillRate": 61,
+    "fillRate": 59,
     "premium": false
   },
   {
     "name": "description",
     "type": "string",
     "description": "Full marketing description text (HTML tags stripped except br)",
-    "fillRate": 62,
+    "fillRate": 59,
     "premium": false
   },
   {
     "name": "images",
     "type": "string",
     "description": "All listing image URLs as JSON array",
-    "fillRate": 87,
+    "fillRate": 86,
     "premium": true
   },
   {
     "name": "imagesCount",
     "type": "float",
     "description": "Number of listing images",
-    "fillRate": 87,
+    "fillRate": 86,
     "premium": false
   },
   {
