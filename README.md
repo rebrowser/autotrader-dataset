@@ -1,6 +1,6 @@
 # AutoTrader Vehicle Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--17-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-6.0M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/autotrader)
+![Updated](https://img.shields.io/badge/updated-2026--12--18-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-6.2M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/autotrader)
 
 New, used, and certified pre-owned vehicle listings from AutoTrader with pricing, KBB valuations, dealer info, drivetrain specs, and listing placement data.
 
@@ -21,7 +21,7 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 
 
 
-> **6,019,597** total records from 2025-11-16 to 2026-12-13, **up to 30,000** rows in this sample (0.50% of full dataset).
+> **6,159,477** total records from 2025-11-16 to 2026-12-13, **up to 30,000** rows in this sample (0.49% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](car-listings/chart-growth.svg)
@@ -46,7 +46,7 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 | `mileage` | `float` | 100% | Odometer reading in miles |
 | `salePrice` 🔒 | `float` | 93% | Listed sale price in USD |
 | `msrp` | `float` | 15% | Manufacturer Suggested Retail Price in USD (for New vehicles) |
-| `dealIndicator` | `string` | 43% | KBB deal rating (Great, Good, Fair, High, Overpriced) |
+| `dealIndicator` | `string` | 42% | KBB deal rating (Great, Good, Fair, High, Overpriced) |
 | `kbbFairPurchasePrice` 🔒 | `float` | 88% | KBB Fair Purchase Price estimate in USD |
 | `kbbFairPriceLow` | `float` | 88% | KBB Fair Purchase Price low range in USD |
 | `kbbFairPriceHigh` | `float` | 88% | KBB Fair Purchase Price high range in USD |
@@ -71,10 +71,10 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 | `isHot` | `bool` | 100% | Hot listing flag (high interest) |
 | `isNewlyListed` | `bool` | 100% | Recently listed flag |
 | `isReducedPrice` | `bool` | 100% | Price recently reduced flag |
-| `isNoHagglePrice` | `bool` | 23% | No-haggle/fixed price flag |
+| `isNoHagglePrice` | `bool` | 22% | No-haggle/fixed price flag |
 | `hasSpecialOffer` | `bool` | 100% | Has special offer/promotion |
-| `moneyBackGuarantee` | `bool` | 23% | Money-back guarantee offered |
-| `mainImageIsStock` | `bool` | 23% | Main image is stock photo (not actual vehicle) |
+| `moneyBackGuarantee` | `bool` | 22% | Money-back guarantee offered |
+| `mainImageIsStock` | `bool` | 22% | Main image is stock photo (not actual vehicle) |
 | `priority` | `string` | 100% | Listing priority/tier (PREMIUM, STANDARD, BASIC) |
 | `sellerId` | `float` | 100% | Seller/dealer ID |
 | `sellerName` 🔒 | `string` | 100% | Seller/dealer name |
@@ -84,14 +84,14 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 | `sellerWebsite` 🔒 | `string` | 95% | Seller website URL |
 | `isPrivateSeller` | `bool` | 100% | Whether seller is a private seller (true) or dealer (false) |
 | `sellerContractLevel` | `string` | 95% | Seller contract level (PARTNER, STANDARD, etc.) |
-| `kbbVehicleId` | `float` | 90% | KBB vehicle ID for price lookup |
-| `kbbConsumerRatings` | `float` | 56% | KBB consumer rating (1-5 scale) |
-| `kbbConsumerReviewCount` | `float` | 56% | Number of KBB consumer reviews |
-| `safetyRecallCount` | `float` | 51% | Number of open safety recalls |
+| `kbbVehicleId` | `float` | 89% | KBB vehicle ID for price lookup |
+| `kbbConsumerRatings` | `float` | 55% | KBB consumer rating (1-5 scale) |
+| `kbbConsumerReviewCount` | `float` | 55% | Number of KBB consumer reviews |
+| `safetyRecallCount` | `float` | 50% | Number of open safety recalls |
 | `vhrPreview` | `string` | 91% | Vehicle history report preview flags (JSON array: NO_SALVAGE_TITLE, NO_ACCIDENTS_REPORTED, ONE_OWNER, etc.) |
-| `options` | `string` | 57% | Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other |
-| `optionsCount` | `float` | 57% | Total number of options across all categories |
-| `description` | `string` | 58% | Full marketing description text (HTML tags stripped except br) |
+| `options` | `string` | 56% | Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other |
+| `optionsCount` | `float` | 56% | Total number of options across all categories |
+| `description` | `string` | 57% | Full marketing description text (HTML tags stripped except br) |
 | `images` 🔒 | `string` | 85% | All listing image URLs as JSON array |
 | `imagesCount` | `float` | 85% | Number of listing images |
 | `sellerAddress` | `string` | 98% | Seller address line 1 |
@@ -115,10 +115,10 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Used | 4,367,577 | `███████████████░░░░░` 72.6% |
-| New | 911,157 | `███░░░░░░░░░░░░░░░░░` 15.1% |
-| Certified | 691,384 | `██░░░░░░░░░░░░░░░░░░` 11.5% |
-| Third-Party Certified | 49,479 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
+| Used | 4,441,375 | `██████████████░░░░░░` 72.1% |
+| New | 968,448 | `███░░░░░░░░░░░░░░░░░` 15.7% |
+| Certified | 699,253 | `██░░░░░░░░░░░░░░░░░░` 11.4% |
+| Third-Party Certified | 50,401 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
 
 </details>
 
@@ -129,14 +129,14 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 
 | Value | Count | Share |
 | --- | --- | --- |
-| SUV | 3,199,152 | `███████████░░░░░░░░░` 53.6% |
-| TRUCKS | 1,111,887 | `████░░░░░░░░░░░░░░░░` 18.6% |
-| SEDAN | 979,801 | `███░░░░░░░░░░░░░░░░░` 16.4% |
-| HATCH | 193,898 | `█░░░░░░░░░░░░░░░░░░░` 3.2% |
-| VANS | 178,382 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
-| COUPE | 178,294 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
-| CONVERT | 103,489 | `░░░░░░░░░░░░░░░░░░░░` 1.7% |
-| WAGON | 22,178 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
+| SUV | 3,280,804 | `███████████░░░░░░░░░` 53.7% |
+| TRUCKS | 1,137,514 | `████░░░░░░░░░░░░░░░░` 18.6% |
+| SEDAN | 1,000,578 | `███░░░░░░░░░░░░░░░░░` 16.4% |
+| HATCH | 197,683 | `█░░░░░░░░░░░░░░░░░░░` 3.2% |
+| VANS | 182,687 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
+| COUPE | 180,559 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
+| CONVERT | 104,641 | `░░░░░░░░░░░░░░░░░░░░` 1.7% |
+| WAGON | 22,495 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
 
 </details>
 
@@ -147,10 +147,10 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Gas | 5,310,450 | `██████████████████░░` 89.5% |
-| Hybrid: Gas/Electric | 333,970 | `█░░░░░░░░░░░░░░░░░░░` 5.6% |
-| Electric | 211,596 | `█░░░░░░░░░░░░░░░░░░░` 3.6% |
-| Plug-in Hybrid: Gas/Electric | 77,287 | `░░░░░░░░░░░░░░░░░░░░` 1.3% |
+| Gas | 5,429,620 | `██████████████████░░` 89.4% |
+| Hybrid: Gas/Electric | 347,548 | `█░░░░░░░░░░░░░░░░░░░` 5.7% |
+| Electric | 216,577 | `█░░░░░░░░░░░░░░░░░░░` 3.6% |
+| Plug-in Hybrid: Gas/Electric | 79,437 | `░░░░░░░░░░░░░░░░░░░░` 1.3% |
 
 </details>
 
@@ -161,16 +161,16 @@ AutoTrader vehicle listings with make, model, trim, body style, mileage, MSRP, K
 
 | Value | Count | Share |
 | --- | --- | --- |
-| TX | 698,221 | `████░░░░░░░░░░░░░░░░` 20.2% |
-| FL | 626,986 | `████░░░░░░░░░░░░░░░░` 18.2% |
-| CA | 592,476 | `███░░░░░░░░░░░░░░░░░` 17.2% |
-| OH | 273,402 | `██░░░░░░░░░░░░░░░░░░` 7.9% |
-| NC | 233,890 | `█░░░░░░░░░░░░░░░░░░░` 6.8% |
-| GA | 228,024 | `█░░░░░░░░░░░░░░░░░░░` 6.6% |
-| PA | 213,321 | `█░░░░░░░░░░░░░░░░░░░` 6.2% |
-| IL | 209,512 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
-| MI | 188,165 | `█░░░░░░░░░░░░░░░░░░░` 5.5% |
-| NY | 187,867 | `█░░░░░░░░░░░░░░░░░░░` 5.4% |
+| TX | 713,538 | `████░░░░░░░░░░░░░░░░` 20.2% |
+| FL | 642,378 | `████░░░░░░░░░░░░░░░░` 18.2% |
+| CA | 603,976 | `███░░░░░░░░░░░░░░░░░` 17.1% |
+| OH | 280,125 | `██░░░░░░░░░░░░░░░░░░` 7.9% |
+| NC | 238,871 | `█░░░░░░░░░░░░░░░░░░░` 6.8% |
+| GA | 233,523 | `█░░░░░░░░░░░░░░░░░░░` 6.6% |
+| PA | 218,707 | `█░░░░░░░░░░░░░░░░░░░` 6.2% |
+| IL | 214,285 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| NY | 193,174 | `█░░░░░░░░░░░░░░░░░░░` 5.5% |
+| MI | 192,849 | `█░░░░░░░░░░░░░░░░░░░` 5.5% |
 
 </details>
 
@@ -189,23 +189,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Car Listings
 
 
-[Listings with Pricing Data](https://rebrowser.net/products/datasets/autotrader/car-listings/views/listings-with-pricing) — 5,080,620 records
+[Listings with Pricing Data](https://rebrowser.net/products/datasets/autotrader/car-listings/views/listings-with-pricing) — 5,105,345 records
 
 ↳ `[{"field":"salePrice","op":"gt","value":0},{"sort":"salePrice DESC"}]`
 
-[Certified Pre-Owned Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/certified-preowned-listings) — 654,471 records
+[Certified Pre-Owned Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/certified-preowned-listings) — 656,863 records
 
 ↳ `[{"field":"listingType","op":"is","value":"Certified"},{"sort":"salePrice DESC"}]`
 
-[New Vehicle Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/new-vehicle-listings) — 698,177 records
+[New Vehicle Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/new-vehicle-listings) — 703,402 records
 
 ↳ `[{"field":"listingType","op":"is","value":"New"},{"sort":"msrp DESC"}]`
 
-[Used Vehicle Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/used-vehicle-listings) — 3,962,053 records
+[Used Vehicle Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/used-vehicle-listings) — 3,984,199 records
 
 ↳ `[{"field":"listingType","op":"is","value":"Used"},{"sort":"salePrice DESC"}]`
 
-[Premium and Sponsored Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/premium-listings) — 1,227,177 records
+[Premium and Sponsored Listings](https://rebrowser.net/products/datasets/autotrader/car-listings/views/premium-listings) — 1,227,174 records
 
 ↳ `[{"field":"priority","op":"is","value":"PREMIUM"},{"sort":"salePrice DESC"}]`
 
