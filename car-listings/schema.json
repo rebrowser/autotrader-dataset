@@ -395,7 +395,7 @@
     "name": "kbbVehicleId",
     "type": "float",
     "description": "KBB vehicle ID for price lookup",
-    "fillRate": 89,
+    "fillRate": 90,
     "premium": false
   },
   {
@@ -444,7 +444,7 @@
     "name": "description",
     "type": "string",
     "description": "Full marketing description text (HTML tags stripped except br)",
-    "fillRate": 53,
+    "fillRate": 54,
     "premium": false
   },
   {
