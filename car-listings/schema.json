@@ -129,7 +129,7 @@
     "name": "dealIndicator",
     "type": "string",
     "description": "KBB deal rating (Great, Good, Fair, High, Overpriced)",
-    "fillRate": 41,
+    "fillRate": 40,
     "premium": false
   },
   {
@@ -171,7 +171,7 @@
     "name": "interiorColor",
     "type": "string",
     "description": "Interior color name (e.g., Espresso Brown, Blue)",
-    "fillRate": 95,
+    "fillRate": 94,
     "premium": false
   },
   {
@@ -395,28 +395,28 @@
     "name": "kbbVehicleId",
     "type": "float",
     "description": "KBB vehicle ID for price lookup",
-    "fillRate": 90,
+    "fillRate": 89,
     "premium": false
   },
   {
     "name": "kbbConsumerRatings",
     "type": "float",
     "description": "KBB consumer rating (1-5 scale)",
-    "fillRate": 51,
+    "fillRate": 50,
     "premium": false
   },
   {
     "name": "kbbConsumerReviewCount",
     "type": "float",
     "description": "Number of KBB consumer reviews",
-    "fillRate": 51,
+    "fillRate": 50,
     "premium": false
   },
   {
     "name": "safetyRecallCount",
     "type": "float",
     "description": "Number of open safety recalls",
-    "fillRate": 47,
+    "fillRate": 45,
     "premium": false
   },
   {
@@ -430,35 +430,35 @@
     "name": "options",
     "type": "string",
     "description": "Vehicle options object with subcategories: exterior, interior, safety, mechanical, technology, other",
-    "fillRate": 53,
+    "fillRate": 52,
     "premium": false
   },
   {
     "name": "optionsCount",
     "type": "float",
     "description": "Total number of options across all categories",
-    "fillRate": 53,
+    "fillRate": 52,
     "premium": false
   },
   {
     "name": "description",
     "type": "string",
     "description": "Full marketing description text (HTML tags stripped except br)",
-    "fillRate": 53,
+    "fillRate": 52,
     "premium": false
   },
   {
     "name": "images",
     "type": "string",
     "description": "All listing image URLs as JSON array",
-    "fillRate": 84,
+    "fillRate": 83,
     "premium": true
   },
   {
     "name": "imagesCount",
     "type": "float",
     "description": "Number of listing images",
-    "fillRate": 84,
+    "fillRate": 83,
     "premium": false
   },
   {
